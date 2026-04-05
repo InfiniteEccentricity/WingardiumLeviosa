@@ -1,0 +1,150 @@
+<sdf version="1.6">
+  <world name="dynamic_world">
+
+    <!-- Ground + Light -->
+    <include><uri>model://ground_plane</uri></include>
+    <include><uri>model://sun</uri></include>
+
+    <!-- ===== OUTER WALLS ===== -->
+    <!-- Top -->
+    <model name="top_wall">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>10 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>10 0.2 1</size></box></geometry></visual>
+        <pose>0 5 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- Bottom -->
+    <model name="bottom_wall">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>10 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>10 0.2 1</size></box></geometry></visual>
+        <pose>0 -5 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- Left -->
+    <model name="left_wall">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 10 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 10 1</size></box></geometry></visual>
+        <pose>-5 0 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- Right -->
+    <model name="right_wall">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 10 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 10 1</size></box></geometry></visual>
+        <pose>5 0 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- ===== LEVEL 1 (y = 3) ===== -->
+    <!-- Gap slightly LEFT of center -->
+    <model name="lvl1_left">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>3.5 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>3.5 0.2 1</size></box></geometry></visual>
+        <pose>-2.75 3 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <model name="lvl1_right">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>3.5 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>3.5 0.2 1</size></box></geometry></visual>
+        <pose>2.0 3 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- ===== LEVEL 2 (y = 1.5) ===== -->
+    <!-- Gap slightly RIGHT -->
+    <model name="lvl2_left">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>4.5 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>4.5 0.2 1</size></box></geometry></visual>
+        <pose>-1.5 1.5 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <model name="lvl2_right">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>2.5 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.5 0.2 1</size></box></geometry></visual>
+        <pose>3.75 1.5 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- ===== LEVEL 3 (y = 0) ===== -->
+    <!-- Gap centered -->
+    <model name="lvl3_left">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>4 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>4 0.2 1</size></box></geometry></visual>
+        <pose>-2 0 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <model name="lvl3_right">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>4 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>4 0.2 1</size></box></geometry></visual>
+        <pose>2 0 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- ===== LEVEL 4 (y = -1.5) ===== -->
+    <!-- Gap LEFT -->
+    <model name="lvl4_left">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>3 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>3 0.2 1</size></box></geometry></visual>
+        <pose>-3.5 -1.5 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <model name="lvl4_right">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>4.5 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>4.5 0.2 1</size></box></geometry></visual>
+        <pose>1.75 -1.5 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- ===== LEVEL 5 (y = -3) ===== -->
+    <!-- Gap RIGHT -->
+    <model name="lvl5_left">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>4.5 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>4.5 0.2 1</size></box></geometry></visual>
+        <pose>-1.75 -3 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+    <model name="lvl5_right">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>3 0.2 1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>3 0.2 1</size></box></geometry></visual>
+        <pose>3.5 -3 0.5 0 0 0</pose>
+      </link>
+    </model>
+
+  </world>
+</sdf>
